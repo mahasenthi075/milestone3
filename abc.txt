@@ -1,0 +1,5 @@
+The error occurs when the server cannot properly read the data sent from Postman. 
+To solve this problem, check the server code and make sure the request body is correctly configured.
+Use the appropriate middleware to parse the incoming data, select the correct HTTP method, and send the data in the proper JSON format.
+After making these changes, restart the server and send the request again. 
+This will help the server receive the data correctly and return the expected response without errors.
